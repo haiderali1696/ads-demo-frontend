@@ -1,0 +1,6 @@
+{
+  "name": "Anderson Drive Club",
+  "description": "Enterprise luxury automotive membership platform and fleet management suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
